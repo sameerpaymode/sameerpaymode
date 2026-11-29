@@ -61,7 +61,7 @@ I work with both **open-source models** and heavyweights like **Azure OpenAI** a
 
 🧠 Specialty → **LLMs · RAG · AI Agents**
 🏢 Built → **Enterprise-grade AI solutions**
-☁️ Cloud → **Azure · Google · AWS · oracle**
+☁️ Cloud → **Azure · oracle**
 🏅 Certified → **Azure AI Engineer (AI-102)**
 📫 Reach me → **sameerpaymode075@gmail.com**
 
