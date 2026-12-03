@@ -123,27 +123,26 @@ I work with both **open-source models** and heavyweights like **Azure OpenAI** a
 <tr>
 
 <!-- PROJECT 1 · placeholder -->
+
 <td width="50%" align="center" valign="top">
 
-<img src="https://placehold.co/560x300/0D1117/7C3AED?text=Project+01%0Acoming+soon&font=montserrat" width="100%" alt="Project 01 preview" />
+<img src="https://placehold.co/560x300/0D1117/7C3AED?text=Multi-Model+RAG%0AChromaDB+%7C+LangChain&font=montserrat" width="100%" alt="Multi-Model RAG Pipeline Preview" />
 
-### 🚧 Your First Project
+### 🧠 Multi-Model RAG Pipeline
 
-A short one-line description of what this project does and why it's cool.
+A multimodal Retrieval-Augmented Generation pipeline using ChromaDB, LangChain, and MultiVectorRetriever to process unstructured documents and images, with SQLite for local image storage.
 
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square" />
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square" />
-<img src="https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logoColor=black" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" />
 
 <br/><br/>
 
-<a href="https://sameerpaymode.github.io/REPO-NAME/">
-  <img src="https://img.shields.io/badge/▶%20LIVE%20DEMO-7C3AED?style=for-the-badge" alt="Live demo" />
-</a>
-<a href="https://github.com/sameerpaymode/REPO-NAME">
+<a href="https://github.com/sameerpaymode/Multi-model-RAG">
   <img src="https://img.shields.io/badge/SOURCE%20CODE-0D1117?style=for-the-badge&logo=github" alt="Source code" />
 </a>
-
 </td>
 
 <!-- PROJECT 2 · placeholder -->
